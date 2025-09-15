@@ -73,6 +73,3 @@ Vitória do Leões!
 - Incluir faltas, cartões e prorrogação.  
 - Criar uma interface gráfica com Tkinter ou Pygame.  
 
----
-
-👉 Sugestão de nome: **`futebol-simulator`** (em inglês) ou **`simulador-de-futebol`** (em português).  
